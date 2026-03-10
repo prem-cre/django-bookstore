@@ -146,8 +146,8 @@ Ashkan Ahrari - Backend & Deployment Specialist
 
 Portfolio: [codewithashkan.com](https://codewithashkan.com/)
 
-GitHub: [AsHkAn-Django](https://github.com/AsHkAn-Django)
+GitHub: [prem-cre](https://github.com/prem-cre)
 
-LinkedIn: [Ashkan Ahrari](https://www.linkedin.com/in/ashkan-ahrari/)
+LinkedIn: [Prem Kumar Mahanty](https://www.linkedin.com/in/prem-kumar-mahanty/)
 
 I specialize in deploying scalable Django architectures. Open for contract and full-time backend roles.
